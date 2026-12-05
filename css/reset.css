@@ -1,0 +1,43 @@
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    color: var(--font-color); /* Cor padrão dos textos na página */
+}
+
+/* Configuração das cores da página */
+:root {
+    --cor-logotipo: rgb(215, 231, 255);
+    --cor-principal: rgb(0, 0, 200); /* Cor principal da página */
+    --cor-secundaria: rgb(26, 26, 26); /* Cor do background */
+    --font-color: rgb(240, 248, 255);
+    --highlight-color: #95a6da;
+
+    --font-principal: "Montserrat", sans-serif; /* Fonte principal da página */
+    --font-titulo: "Lora", serif;
+    --font-highlight: "Merriweather Sans", sans-serif;
+}
+
+@font-face {
+    font-family: "Lancelot";
+    src: url("fonts/Lancelot/Lancelot-Regular.ttf");
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+        "FILL" 0,
+        "wght" 400,
+        "GRAD" 0,
+        "opsz" 24;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+  }
+  
